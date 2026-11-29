@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this pipeline, please cite it and the core tools listed in the README."
+type: software
+title: ttf-emu
+abstract: "Lean Nextflow pipeline for full-length ONT or PacBio HiFi 16S taxonomic profiling with Emu 3.5.1. Research use only. Not for clinical or diagnostic use."
+authors:
+  - name: "TreeTopUnder"
+    website: "https://treetopunder.com"
+repository-code: "https://github.com/TreeTopUnder/ttf-emu"
+url: "https://treetopunder.com"
+license: MIT
+version: "0.1.1"
+date-released: "2026-11-24"
+keywords:
+  - Emu
+  - 16S
+  - Nanopore
+  - PacBio
+  - Nextflow
+  - TreeTopFlow
+  - TreeTopUnder
+references:
+  - type: article
+    title: "Emu: species-level microbial community profiling of full-length 16S rRNA Oxford Nanopore sequencing data"
+    authors:
+      - family-names: Curry
+        given-names: Kristen D.
+    year: 2022
+    journal: "Nature Methods"
+    volume: "19"
+    start: 845
+    end: 853
+    doi: "10.1038/s41592-022-01520-4"
