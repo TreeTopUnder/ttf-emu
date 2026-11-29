@@ -68,12 +68,12 @@ outdir/
 - Docker, Singularity, or Conda. The documented command-line path uses `-profile docker` (images from quay.io / Biocontainers).
 - An Emu 16S database (default below).
 
-There is currently no git tag for version `0.1.1` on the repository; the command below uses `-r main`, which is the `0.1.1` code as of 24 November 2026.
+The commands below pin `-r v0.1.1`. That tag is not on the repository yet (checked 29 November 2026); it must be created from the current `0.1.1` code before these commands will resolve.
 
 ## Quick start
 
 ```bash
-nextflow run TreeTopUnder/ttf-emu -r main \
+nextflow run TreeTopUnder/ttf-emu -r v0.1.1 \
   --input samplesheet.csv \
   --outdir results \
   -profile docker
@@ -82,7 +82,7 @@ nextflow run TreeTopUnder/ttf-emu -r main \
 Optional metadata:
 
 ```bash
-nextflow run TreeTopUnder/ttf-emu -r main \
+nextflow run TreeTopUnder/ttf-emu -r v0.1.1 \
   --input samplesheet.csv \
   --outdir results \
   --metadata metadata.tsv \
@@ -92,7 +92,7 @@ nextflow run TreeTopUnder/ttf-emu -r main \
 The S3 default below is used unless you pass `--emu_db`. If you cannot read `s3://codonyat/refdb/public/emu/default`, pass the HTTPS mirror or a local path:
 
 ```bash
-nextflow run TreeTopUnder/ttf-emu -r main \
+nextflow run TreeTopUnder/ttf-emu -r v0.1.1 \
   --input samplesheet.csv \
   --outdir results \
   --emu_db https://refdb.treetopunder.com/emu/default/ \
@@ -102,7 +102,7 @@ nextflow run TreeTopUnder/ttf-emu -r main \
 AWS Batch (TreeTopFlow controllers pass the worker config with `-c`; do not require `--aws_queue`):
 
 ```bash
-nextflow run TreeTopUnder/ttf-emu -r main \
+nextflow run TreeTopUnder/ttf-emu -r v0.1.1 \
   -profile awsbatch \
   -c /path/to/worker/awsbatch.config \
   -work-dir s3://bucket/work \
